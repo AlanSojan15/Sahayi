@@ -3,34 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nadan Pantry support</title>
+  <title>Nadan Pantry help</title>
+  <script>try { const t = localStorage.getItem("sahayi_theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <link rel="stylesheet" href="css/app.css">
 </head>
-<body>
-  <div class="shop">
-    <div class="demo-banner" id="banner" hidden></div>
-    <header class="shop-head">
-      <span class="mark" id="mark" style="color: var(--ink)"></span>
-      <div><h1>Nadan Pantry support</h1><p>Orders, delivery, returns and products</p></div>
-      <button class="btn ghost small" id="reset" type="button">New chat</button>
-    </header>
+<body class="shop-page">
+  <div class="app">
+    <aside class="brand-panel" aria-label="About Nadan Pantry">
+      <div class="brand-top">
+        <span class="logo mark"></span>
+        <div><b>Nadan Pantry</b><small>Homemade pickles, snacks and spices from Angamaly, Kerala</small></div>
+      </div>
+      <h1>Hello! I'm <em>Sahayi</em>, the Nadan Pantry helper.</h1>
+      <p>I can check on your order, explain delivery and refunds, and tell you what's in stock. Pick a topic or just type below.</p>
+      <div class="topics" id="topics"></div>
+      <div class="assure" id="assure"></div>
+    </aside>
 
-    <main class="thread" id="thread" aria-live="polite">
-      <section class="empty" id="empty">
-        <h2>How can we help?</h2>
-        <p>Ask about delivery times, refunds, ingredients or storage. For anything about your order, have the order number and the email or phone you used ready.</p>
-        <div class="examples" id="examples"></div>
-      </section>
-    </main>
+    <section class="chat-card" aria-label="Chat with Sahayi">
+      <header class="chat-head">
+        <span class="logo mark"></span>
+        <div class="who">
+          <b>Sahayi</b>
+          <small><i class="live"></i>Online<span class="long">&nbsp;· answers from Nadan Pantry policies</span></small>
+        </div>
+        <div class="tools">
+          <button class="icon-btn" id="theme" type="button"></button>
+          <button class="btn ghost small" id="reset" type="button">New chat</button>
+        </div>
+      </header>
+      <div class="banner" id="banner" hidden></div>
 
-    <div class="composer">
-      <form id="form" autocomplete="off">
-        <label class="sr" for="box">Your message</label>
-        <textarea id="box" rows="1" maxlength="1500" placeholder="Type your question"></textarea>
-        <button class="btn" id="send" type="submit">Send</button>
-      </form>
-      <p class="hint" id="hint">Answers can be wrong. Refunds are only ever approved by a person on our team.</p>
-    </div>
+      <main class="thread" id="thread" aria-live="polite">
+        <section class="welcome" id="welcome">
+          <span class="logo mark"></span>
+          <h2>How can we help today?</h2>
+          <p>Ask about delivery times, refunds, ingredients or storage. For anything about your order, keep your order number and the email or phone you used handy.</p>
+          <div class="chips" id="examples"></div>
+        </section>
+      </main>
+
+      <footer class="composer">
+        <form id="form" autocomplete="off">
+          <label class="sr" for="box">Your message</label>
+          <textarea id="box" rows="1" maxlength="1500" placeholder="Type your question…"></textarea>
+          <button class="send" id="send" type="submit" aria-label="Send"></button>
+        </form>
+        <p class="hint">Answers can be wrong. Refunds are only ever approved by a person on our team.</p>
+      </footer>
+    </section>
   </div>
   <script src="js/common.js"></script>
   <script src="js/chat.js"></script>

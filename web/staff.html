@@ -4,28 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sahayi staff console</title>
+  <script>try { const t = localStorage.getItem("sahayi_theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-  <div class="console">
-    <aside class="side">
-      <div class="brand"><span id="mark" style="color:#fff"></span>Sahayi</div>
+  <div class="console" id="console">
+    <aside class="side" id="side">
+      <div class="brand"><span class="logo mark"></span><div><b>Sahayi</b><small>Nadan Pantry staff console</small></div></div>
       <nav id="nav" aria-label="Sections"></nav>
-      <div class="foot"><span id="modeline"></span><button class="btn ghost small" id="logout" type="button">Sign out</button></div>
+      <div class="foot">
+        <div class="model-chip" id="modeline"><i class="dot"></i><span>Connecting…</span></div>
+        <div class="actions-row">
+          <button class="icon-btn" id="theme" type="button"></button>
+          <button class="signout" id="logout" type="button">Sign out</button>
+        </div>
+      </div>
     </aside>
-    <main class="pane" id="pane" tabindex="-1"></main>
+    <div class="scrim" id="scrim"></div>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu" id="menu" type="button" aria-label="Open menu"></button>
+        <div><h1 id="title">Overview</h1><p id="subtitle"></p></div>
+        <div class="top-actions"><button class="icon-btn" id="refresh" type="button" title="Refresh" aria-label="Refresh"></button></div>
+      </header>
+      <main class="pane" id="pane" tabindex="-1"></main>
+    </div>
   </div>
 
-  <dialog id="login">
-    <form method="dialog" id="loginForm">
+  <div class="login" id="login" hidden>
+    <form id="loginForm">
+      <span class="logo mark"></span>
       <h2>Staff sign in</h2>
-      <p style="color:var(--muted);margin:.4rem 0 0">Demo key: <b>staff-demo</b>. Set your own with SAHAYI_STAFF_KEY.</p>
+      <p>Nadan Pantry support console. Demo key: <code>staff-demo</code>. Set your own with <code>SAHAYI_STAFF_KEY</code>.</p>
       <label for="key">Staff key</label>
-      <input id="key" type="password" autocomplete="off" required>
+      <input class="field" id="key" type="password" autocomplete="off" required>
       <p class="msgline" id="loginErr"></p>
-      <button class="btn" type="submit" style="margin-top:.8rem">Sign in</button>
+      <button class="btn" type="submit">Sign in</button>
     </form>
-  </dialog>
+  </div>
   <script src="js/common.js"></script>
   <script src="js/staff.js"></script>
 </body>
