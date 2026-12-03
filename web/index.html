@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nadan Pantry support</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="shop">
+    <div class="demo-banner" id="banner" hidden></div>
+    <header class="shop-head">
+      <span class="mark" id="mark" style="color: var(--ink)"></span>
+      <div><h1>Nadan Pantry support</h1><p>Orders, delivery, returns and products</p></div>
+      <button class="btn ghost small" id="reset" type="button">New chat</button>
+    </header>
+
+    <main class="thread" id="thread" aria-live="polite">
+      <section class="empty" id="empty">
+        <h2>How can we help?</h2>
+        <p>Ask about delivery times, refunds, ingredients or storage. For anything about your order, have the order number and the email or phone you used ready.</p>
+        <div class="examples" id="examples"></div>
+      </section>
+    </main>
+
+    <div class="composer">
+      <form id="form" autocomplete="off">
+        <label class="sr" for="box">Your message</label>
+        <textarea id="box" rows="1" maxlength="1500" placeholder="Type your question"></textarea>
+        <button class="btn" id="send" type="submit">Send</button>
+      </form>
+      <p class="hint" id="hint">Answers can be wrong. Refunds are only ever approved by a person on our team.</p>
+    </div>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

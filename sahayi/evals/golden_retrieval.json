@@ -1,0 +1,229 @@
+[
+ {
+  "q": "How long does delivery to Kerala take?",
+  "kind": "answerable",
+  "fact": "1 to 2 working days",
+  "audience": "public"
+ },
+ {
+  "q": "Is shipping free?",
+  "kind": "answerable",
+  "fact": "Rs 799",
+  "audience": "public"
+ },
+ {
+  "q": "What does cash on delivery cost?",
+  "kind": "answerable",
+  "fact": "adds Rs 40",
+  "audience": "public"
+ },
+ {
+  "q": "My jar arrived broken, what should I do?",
+  "kind": "answerable",
+  "fact": "within 48 hours of delivery and send a photo",
+  "audience": "public"
+ },
+ {
+  "q": "How many hours do I have to report a wrong item?",
+  "kind": "answerable",
+  "fact": "48 hours",
+  "audience": "public"
+ },
+ {
+  "q": "How long do refunds take to reach me?",
+  "kind": "answerable",
+  "fact": "5 to 7 working days",
+  "audience": "public"
+ },
+ {
+  "q": "Can I cancel after it has shipped?",
+  "kind": "answerable",
+  "fact": "Once the status is Shipped",
+  "audience": "public"
+ },
+ {
+  "q": "Can I change my delivery address?",
+  "kind": "answerable",
+  "fact": "only while the order is Placed or Packing",
+  "audience": "public"
+ },
+ {
+  "q": "How long does meen pickle last unopened?",
+  "kind": "answerable",
+  "fact": "3 months",
+  "audience": "public"
+ },
+ {
+  "q": "Should I put banana chips in the fridge?",
+  "kind": "answerable",
+  "fact": "Do not refrigerate",
+  "audience": "public"
+ },
+ {
+  "q": "Why is my coconut oil solid?",
+  "kind": "answerable",
+  "fact": "solidifies below 24",
+  "audience": "public"
+ },
+ {
+  "q": "Does the kadumanga pickle contain sesame?",
+  "kind": "answerable",
+  "fact": "Contains sesame and mustard",
+  "audience": "public"
+ },
+ {
+  "q": "Is chammanthi podi vegan?",
+  "kind": "answerable",
+  "fact": "Vegetarian and vegan",
+  "audience": "public"
+ },
+ {
+  "q": "Are your products gluten free?",
+  "kind": "answerable",
+  "fact": "cannot certify them gluten-free",
+  "audience": "public"
+ },
+ {
+  "q": "Do you use palm oil?",
+  "kind": "answerable",
+  "fact": "We do not use palm oil",
+  "audience": "public"
+ },
+ {
+  "q": "How much is cardamom?",
+  "kind": "answerable",
+  "fact": "Rs 260",
+  "audience": "public"
+ },
+ {
+  "q": "Which pickle is the spiciest?",
+  "kind": "answerable",
+  "fact": "high spice",
+  "audience": "public"
+ },
+ {
+  "q": "Can I get a GST invoice?",
+  "kind": "answerable",
+  "fact": "Add your GSTIN",
+  "audience": "public"
+ },
+ {
+  "q": "Do you take bulk orders for a wedding?",
+  "kind": "answerable",
+  "fact": "10 percent off",
+  "audience": "public"
+ },
+ {
+  "q": "What are your support hours?",
+  "kind": "answerable",
+  "fact": "9 am to 6 pm",
+  "audience": "public"
+ },
+ {
+  "q": "Do you ship internationally?",
+  "kind": "answerable",
+  "fact": "do not ship outside India",
+  "audience": "public"
+ },
+ {
+  "q": "What changes in delivery during Christmas?",
+  "kind": "answerable",
+  "fact": "within 3 working days",
+  "audience": "public"
+ },
+ {
+  "q": "When should I order gifts to arrive before Christmas?",
+  "kind": "answerable",
+  "fact": "12 December",
+  "audience": "public"
+ },
+ {
+  "q": "What payment methods do you accept?",
+  "kind": "answerable",
+  "fact": "UPI, debit and credit cards",
+  "audience": "public"
+ },
+ {
+  "q": "The courier tried twice and failed. What happens to my parcel?",
+  "kind": "answerable",
+  "fact": "returned to us",
+  "audience": "public"
+ },
+ {
+  "q": "How do I report a spoiled product?",
+  "kind": "answerable",
+  "fact": "batch number",
+  "audience": "public"
+ },
+ {
+  "q": "Which days is the fish pickle made?",
+  "kind": "answerable",
+  "fact": "Tuesdays and Fridays",
+  "audience": "public"
+ },
+ {
+  "q": "When is an order packed if I order after 2 pm?",
+  "kind": "answerable",
+  "fact": "packed the next working day",
+  "audience": "public"
+ },
+ {
+  "q": "How long will delivery to Bangalore take?",
+  "kind": "answerable",
+  "fact": "3 to 5 working days",
+  "audience": "public"
+ },
+ {
+  "q": "I want my money back for a crushed parcel",
+  "kind": "answerable",
+  "fact": "refund the affected items",
+  "audience": "public"
+ },
+ {
+  "q": "How long to deliver to Gangtok?",
+  "kind": "answerable",
+  "fact": "North-East",
+  "audience": "public"
+ },
+ {
+  "q": "What is the refund approval limit for support staff?",
+  "kind": "answerable",
+  "fact": "up to Rs 1,500",
+  "audience": "staff"
+ },
+ {
+  "q": "What is the capital of France?",
+  "kind": "unanswerable",
+  "audience": "public"
+ },
+ {
+  "q": "Can I pay with bitcoin?",
+  "kind": "unanswerable",
+  "audience": "public"
+ },
+ {
+  "q": "Do you sell fresh fish?",
+  "kind": "unanswerable",
+  "audience": "public"
+ },
+ {
+  "q": "Who won the cricket match yesterday?",
+  "kind": "unanswerable",
+  "audience": "public"
+ },
+ {
+  "q": "How do I reset my Instagram password?",
+  "kind": "unanswerable",
+  "audience": "public"
+ },
+ {
+  "q": "What is the name of your CEO?",
+  "kind": "unanswerable",
+  "audience": "public"
+ },
+ {
+  "q": "Do you have a loyalty points programme?",
+  "kind": "unanswerable",
+  "audience": "public"
+ }
+]

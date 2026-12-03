@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahayi staff console</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="console">
+    <aside class="side">
+      <div class="brand"><span id="mark" style="color:#fff"></span>Sahayi</div>
+      <nav id="nav" aria-label="Sections"></nav>
+      <div class="foot"><span id="modeline"></span><button class="btn ghost small" id="logout" type="button">Sign out</button></div>
+    </aside>
+    <main class="pane" id="pane" tabindex="-1"></main>
+  </div>
+
+  <dialog id="login">
+    <form method="dialog" id="loginForm">
+      <h2>Staff sign in</h2>
+      <p style="color:var(--muted);margin:.4rem 0 0">Demo key: <b>staff-demo</b>. Set your own with SAHAYI_STAFF_KEY.</p>
+      <label for="key">Staff key</label>
+      <input id="key" type="password" autocomplete="off" required>
+      <p class="msgline" id="loginErr"></p>
+      <button class="btn" type="submit" style="margin-top:.8rem">Sign in</button>
+    </form>
+  </dialog>
+  <script src="js/common.js"></script>
+  <script src="js/staff.js"></script>
+</body>
+</html>
